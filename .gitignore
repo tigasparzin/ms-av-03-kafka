@@ -1,0 +1,8 @@
+.local/
+**/target/
+*.log
+*.mv.db
+*.trace.db
+.idea/
+.vscode/
+*.iml
